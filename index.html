@@ -1,0 +1,19 @@
+<div class="quiz-container">
+  <h2>JavaScript Quiz</h2>
+  <p id="question">What does HTML stand for?</p>
+  <button onclick="checkAnswer('a')">A) Hyper Text Markup Language</button>
+  <button onclick="checkAnswer('b')">B) High Transfer Machine Language</button>
+  <button onclick="checkAnswer('c')">C) Hyperlink Text Machine Language</button>
+  <p id="result"></p>
+</div>
+
+<script>
+function checkAnswer(option) {
+  const result = document.getElementById("result");
+  if (option === 'a') {
+    result.textContent = "✅ Correct! HTML stands for Hyper Text Markup Language.";
+  } else {
+    result.textContent = "❌ Incorrect. Try again!";
+  }
+}
+</script>
